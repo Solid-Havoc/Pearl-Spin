@@ -1,0 +1,13 @@
+{
+  "name": "pearl-spin",
+  "version": "1.0.0",
+  "description": "Pearl Spin — underwater tunnel reflex game",
+  "private": true,
+  "scripts": {
+    "build": "esbuild src/main.js --bundle --minify --outfile=bundle.js",
+    "dev":   "esbuild src/main.js --bundle --watch --outfile=bundle.js"
+  },
+  "devDependencies": {
+    "esbuild": "^0.25.0"
+  }
+}
